@@ -5,6 +5,8 @@ R translation of the Stata package [femlogit](https://github.com/klauspforr/feml
 effects as described by Chamberlain (1980, p. 231), estimated by conditional
 maximum likelihood. The implementation is described in Pforr (2013, 2014, 2017).
 
+THIS TRANSLATION WAS DONE WITH CLAUDE FABLE 5.2!
+
 ## Installation
 
 ```r

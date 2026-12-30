@@ -1,0 +1,30 @@
+Package: femlogit
+Type: Package
+Title: Multinomial Logit Model with Fixed Effects
+Version: 0.8.3
+Authors@R: c(
+    person("Klaus", "Pforr", role = c("aut", "cph"),
+           comment = "Author of the original Stata implementation (femlogit.ado, version 0.8.3)"),
+    person("Your", "Name", email = "you@example.com", role = c("cre", "trl"),
+           comment = "R translation; replace with the maintainer of the R port"))
+Description: Fits the multinomial (polytomous) logistic regression with fixed
+    effects derived by Chamberlain (1980) <doi:10.2307/2297110> by conditional
+    maximum likelihood. This is an R translation of the Stata command
+    'femlogit' described in Pforr (2014) <doi:10.1177/1536867X1401400409>.
+    Supports a free choice of the base outcome, linear constraints on the
+    coefficients, a Huber-White sandwich variance estimator and odds-ratio
+    output.
+License: AGPL-3
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 3.5.0)
+Imports:
+    stats
+Suggests:
+    testthat (>= 3.0.0),
+    survival,
+    numDeriv,
+    haven
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2

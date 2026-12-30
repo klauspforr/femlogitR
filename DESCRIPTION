@@ -5,8 +5,8 @@ Version: 0.8.3
 Authors@R: c(
     person("Klaus", "Pforr", role = c("aut", "cph"),
            comment = "Author of the original Stata implementation (femlogit.ado, version 0.8.3)"),
-    person("Your", "Name", email = "you@example.com", role = c("cre", "trl"),
-           comment = "R translation; replace with the maintainer of the R port"))
+    person("Klaus", "Pforr", email = "klaus.pforr@gesis.org", role = c("cre", "trl"),
+           comment = "R translation; replace with the maintainer of the R port; did the translation with Claude Fable 5.2"))
 Description: Fits the multinomial (polytomous) logistic regression with fixed
     effects derived by Chamberlain (1980) <doi:10.2307/2297110> by conditional
     maximum likelihood. This is an R translation of the Stata command

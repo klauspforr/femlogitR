@@ -101,4 +101,4 @@ Pforr, K. (2017). Detailed description of the implementation the multinomial log
 
 ## License
 
-GNU Affero General Public License v3, as the Stata original. See `LICENSE.md`.
+GNU Affero General Public License v3, as the Stata original. See `LICENSE`.

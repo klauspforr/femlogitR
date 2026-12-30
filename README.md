@@ -10,7 +10,8 @@ THIS TRANSLATION WAS DONE WITH CLAUDE FABLE 5.2!
 ## Installation
 
 ```r
-install.packages("path/to/femlogit_0.8.3.tar.gz", repos = NULL, type = "source")
+# install.packages("remotes")
+remotes::install_github("klauspforr/femlogitR")
 ```
 
 ## Usage
